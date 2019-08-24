@@ -11,7 +11,7 @@ Definition:
 Example:
 
 `
-Controller master = Controller(ControllerId::master);
+Controller master = Controller(ControllerId::master);\n
 PANS::Core::Initialize(master);
 `
 
