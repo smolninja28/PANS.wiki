@@ -12,7 +12,6 @@ Example:
 
 
 `Controller master = Controller(ControllerId::master);`
-
 `PANS::Core::Initialize(master);`
 
 
