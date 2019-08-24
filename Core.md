@@ -1,4 +1,4 @@
-_The core module is contained with Core.cpp and included by Core.hpp_
+`#include "PANS/Core.hpp"`
 
 This module contains basic information required to work with PANS, but has no functionality itself.
 
@@ -11,8 +11,7 @@ Definition:
 Example:
 
 `
-#include "PANS/Core.hpp"
-Controller master = Controller(ControllerId::master):
+Controller master = Controller(ControllerId::master);
 PANS::Core::Initialize(master);
 `
 
