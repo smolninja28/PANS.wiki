@@ -10,11 +10,11 @@ Definition:
 
 Example:
 
-`
-Controller master = Controller(ControllerId::master);
 
-PANS::Core::Initialize(master);
-`
+`Controller master = Controller(ControllerId::master);`
+
+`PANS::Core::Initialize(master);`
+
 
 This method will initialize the core PANS data and returns its success.
 
