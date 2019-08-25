@@ -1,1 +1,1 @@
-Wiki is up-to-date with PANS v1.0.1 and may not be accurate for other versions.
+Wiki is up-to-date with PANS v1.1.0 and may not be accurate for other versions.
