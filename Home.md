@@ -9,12 +9,10 @@ This wiki is structured into two parts. All pages that start with API are in-dep
 
 A list of all PANS tutorials: 
 01. [Setup Tutorial](https://github.com/0X4B-Developer/PANS/wiki/01.-Setup-Tutorial) 
-02. Printing Messages
-03. Configuration Dialogs
-04. Robot Status
-05. Adding the Vision Sensor
-06. Visualizing Vision Sensor Signatures
-07. Averaging Vision Sensor Signatures
-08. Visualizing Averaged Vision Sensor Signatures
-
-### Note: The wiki is still being written, so not all tutorials are finished yet. The documentation, however, is all there!
+02. [Printing Messages](https://github.com/0X4B-Developer/PANS/wiki/02.-Printing-Messages) 
+03. [Configuration Dialogs](https://github.com/0X4B-Developer/PANS/wiki/03.-Configuration-Dialogs) 
+04. [Robot Status](https://github.com/0X4B-Developer/PANS/wiki/04.-Robot-Status) 
+05. [Adding the Vision Sensor](https://github.com/0X4B-Developer/PANS/wiki/05.-Adding-the-Vision-Sensor) 
+06. [Visualizing Vision Sensor Signatures](https://github.com/0X4B-Developer/PANS/wiki/06.-Visualizing-Vision-Sensor-Signatures) 
+07. [Averaging Vision Sensor Signatures](https://github.com/0X4B-Developer/PANS/wiki/07.-Averaging-Vision-Sensor-Signatures) 
+08. [Visualizing Averaged Vision Sensor Signatures](https://github.com/0X4B-Developer/PANS/wiki/08.-Visualizing-Averaged-Vision-Sensor-Signatures) 
