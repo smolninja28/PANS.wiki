@@ -73,7 +73,7 @@ ___
 
 ### ConfigDialog
 `ConfigDialog(std::string title, std::string option0, void (*callback0)(), std::string option1, void (*callback1)())`   
-This function will setup a dialog on the V5 Brain screen for configuration.  A title will appear at the top of the screen, with two buttons below.  Tap either button, and it will call a callback function, then shutdown the dialog.  While the dialog is running, it blocks all other code from running, but by pressing `A` on the master controller, it will shutdown early.  
+This function will setup a dialog on the V5 Brain screen for configuration.  A title will appear at the top of the screen, with two buttons below.  Tap either button, and it will call a callback function, then shutdown the dialog.  While the dialog is running, it blocks all other code from running, but by pressing `X` on the master controller, it will shutdown early.  
 Arguments:  
 `std::string title`:  This is the title of the dialog screen, basically the question to be asked.  
 `std::string option0`:  This is the text that will go in the left button.  
